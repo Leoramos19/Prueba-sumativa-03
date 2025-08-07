@@ -1,0 +1,402 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\views\\direccionamientoips\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\direccionamientoips\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\views\\direccionamientoips\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\direccionamientoips\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\views\\direccionamientoips\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\direccionamientoips\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\views\\direccionamientoips\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\direccionamientoips\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\views\\direccionamientoips\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\direccionamientoips\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\models\\direccionamientoip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:models\\direccionamientoip.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\views\\inicioproyectoes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\inicioproyectoes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\controllers\\direccionamientoipscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:controllers\\direccionamientoipscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\models\\proyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:models\\proyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\models\\trabajadore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:models\\trabajadore.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\models\\detalleproyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:models\\detalleproyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\models\\dbproyectoredescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:models\\dbproyectoredescontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\models\\inicioproyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:models\\inicioproyecto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:models\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\controllers\\inicioproyectoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:controllers\\inicioproyectoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\controllers\\detalleproyectoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:controllers\\detalleproyectoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\views\\inicioproyectoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:views\\inicioproyectoes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\controllers\\proyectoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:controllers\\proyectoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|c:\\users\\usuario\\desktop\\u3_evaluacion_sumativa-master\\u1_evaluacion_sumativa\\controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{001B73BA-6D2B-4703-B9D0-FA16E5B6D32B}|U1_evaluacion_sumativa.csproj|solutionrelative:controllers\\logincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{0ad07096-bba9-4900-a651-0598d26f6d24}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Views\\DireccionamientoIps\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Edit.cshtml",
+              "RelativeToolTip": "Views\\DireccionamientoIps\\Edit.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADoAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T17:29:10.438Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\DireccionamientoIps\\Create.cshtml",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Create.cshtml",
+              "RelativeToolTip": "Views\\DireccionamientoIps\\Create.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABwAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T17:22:17.461Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Index.cshtml",
+              "RelativeDocumentMoniker": "Views\\DireccionamientoIps\\Index.cshtml",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Index.cshtml",
+              "RelativeToolTip": "Views\\DireccionamientoIps\\Index.cshtml",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEwAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T17:21:29.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Views\\DireccionamientoIps\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Delete.cshtml",
+              "RelativeToolTip": "Views\\DireccionamientoIps\\Delete.cshtml",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAEEAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T17:20:49.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\DireccionamientoIps\\Details.cshtml",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\DireccionamientoIps\\Details.cshtml",
+              "RelativeToolTip": "Views\\DireccionamientoIps\\Details.cshtml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAAAEAAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T17:20:05.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DireccionamientoIpsController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Controllers\\DireccionamientoIpsController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DireccionamientoIpsController.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Controllers\\DireccionamientoIpsController.cs",
+              "RelativeToolTip": "Controllers\\DireccionamientoIpsController.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAIwEIAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:16:09.895Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "DetalleProyecto.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\DetalleProyecto.cs",
+              "RelativeDocumentMoniker": "Models\\DetalleProyecto.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\DetalleProyecto.cs",
+              "RelativeToolTip": "Models\\DetalleProyecto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:14:30.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\Usuario.cs",
+              "RelativeDocumentMoniker": "Models\\Usuario.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\Usuario.cs",
+              "RelativeToolTip": "Models\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:14:12.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Trabajadore.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\Trabajadore.cs",
+              "RelativeDocumentMoniker": "Models\\Trabajadore.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\Trabajadore.cs",
+              "RelativeToolTip": "Models\\Trabajadore.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:14:05.199Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:13:37.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DireccionamientoIp.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\DireccionamientoIp.cs",
+              "RelativeDocumentMoniker": "Models\\DireccionamientoIp.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\DireccionamientoIp.cs",
+              "RelativeToolTip": "Models\\DireccionamientoIp.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T17:13:32.581Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Proyecto.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\Proyecto.cs",
+              "RelativeDocumentMoniker": "Models\\Proyecto.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\Proyecto.cs",
+              "RelativeToolTip": "Models\\Proyecto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T16:39:38.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\InicioProyectoes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Views\\InicioProyectoes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\InicioProyectoes\\Create.cshtml",
+              "RelativeToolTip": "Views\\InicioProyectoes\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T16:38:15.226Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Controllers\\LoginController.cs",
+              "RelativeDocumentMoniker": "Controllers\\LoginController.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Controllers\\LoginController.cs",
+              "RelativeToolTip": "Controllers\\LoginController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T16:11:57.169Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "InicioProyectoesController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Controllers\\InicioProyectoesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\InicioProyectoesController.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Controllers\\InicioProyectoesController.cs",
+              "RelativeToolTip": "Controllers\\InicioProyectoesController.cs",
+              "ViewState": "AgIAAIAAAAAAAAAAAAAIwGwAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T15:39:26.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\InicioProyectoes\\Details.cshtml",
+              "RelativeDocumentMoniker": "Views\\InicioProyectoes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Views\\InicioProyectoes\\Details.cshtml",
+              "RelativeToolTip": "Views\\InicioProyectoes\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-07T15:38:56.862Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "InicioProyecto.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\InicioProyecto.cs",
+              "RelativeDocumentMoniker": "Models\\InicioProyecto.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\InicioProyecto.cs",
+              "RelativeToolTip": "Models\\InicioProyecto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBcAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T15:36:46.944Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ProyectoesController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Controllers\\ProyectoesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProyectoesController.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Controllers\\ProyectoesController.cs",
+              "RelativeToolTip": "Controllers\\ProyectoesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T15:36:14.34Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DetalleProyectoesController.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Controllers\\DetalleProyectoesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DetalleProyectoesController.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Controllers\\DetalleProyectoesController.cs",
+              "RelativeToolTip": "Controllers\\DetalleProyectoesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T15:34:24.246Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DbProyectoRedesContext.cs",
+              "DocumentMoniker": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\DbProyectoRedesContext.cs",
+              "RelativeDocumentMoniker": "Models\\DbProyectoRedesContext.cs",
+              "ToolTip": "C:\\Users\\usuario\\Desktop\\u3_evaluacion_sumativa-master\\U1_evaluacion_sumativa\\Models\\DbProyectoRedesContext.cs",
+              "RelativeToolTip": "Models\\DbProyectoRedesContext.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAgwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-07T15:22:31.559Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedWidth": 590,
+          "SelectedChildIndex": -1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
